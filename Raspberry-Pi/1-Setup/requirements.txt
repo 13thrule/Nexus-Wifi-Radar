@@ -1,0 +1,37 @@
+# NEXUS WiFi Scanner - Raspberry Pi Requirements
+# Install with: pip3 install -r requirements.txt
+
+# Core GUI Framework
+Pillow>=8.0.0                  # Image handling for GUI
+pyperclip>=1.8.2              # Clipboard support
+
+# Raspberry Pi Specific
+RPi.GPIO>=0.7.0               # GPIO control for fans/LEDs
+evdev>=1.4.0                  # Keyboard and trackpad input event handling
+
+# System & Hardware
+psutil>=5.8.0                 # System monitoring (CPU, memory, temperature)
+pyserial>=3.5                 # Serial communication for USB devices
+
+# Networking (if extending functionality)
+scapy>=2.4.0                  # Network packet manipulation (optional)
+netifaces>=0.11.0             # Network interface info (optional)
+
+# Utilities
+python-crontab>=2.6.0         # For auto-launch scheduling
+pyyaml>=5.4.0                 # Configuration file support
+
+# Development Tools (optional)
+pytest>=6.0.0                 # Testing
+flake8>=3.9.0                 # Code linting
+black>=21.0                   # Code formatting
+
+# Notes:
+# - Tkinter is built-in with Python, install system package if needed:
+#   sudo apt-get install python3-tk
+# 
+# - libusb development files:
+#   sudo apt-get install libusb-dev libusb-1.0-0-dev
+#
+# - For keyboard/trackpad support (already in system):
+#   sudo apt-get install inputattach xinput xserver-xorg-input-libinput
